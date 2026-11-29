@@ -5,7 +5,7 @@
   <img src="yansntss-light.svg" alt="/yansntss · software engineer" width="560">
 </picture>
 
-<p><strong>Yan Santos</strong> · Tech Lead · Feira de Santana, BA</p>
+<p><strong>Yan Santos</strong> · Tech Lead . BA</p>
 
 </div>
 
