@@ -31,7 +31,7 @@ Nas horas vagas, construo ferramentas open source:
 ### Contato
 
 <p align="center">
-  <a href="[URL DO PORTFÓLIO]"><img src="https://img.shields.io/badge/Portf%C3%B3lio-yansntss-A35139?style=for-the-badge" alt="Portfólio"></a>
+  <a href="https://yansntss.pages.dev/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-yansntss-A35139?style=for-the-badge" alt="Portfólio"></a>
   <a href="https://www.linkedin.com/in/yansntss"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:[SEU E-MAIL SEM COLCHETES]"><img src="https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"></a>
+  <a href="mailto:yansantos.dev@gmail.com"><img src="https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"></a>
 </p>
